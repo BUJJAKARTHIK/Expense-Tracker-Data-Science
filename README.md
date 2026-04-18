@@ -37,14 +37,17 @@ This project:
 ## ▶️ How to Run
 
 ### Step 1
+```
 pip install -r requirements.txt
-
+```
 ### Step 2
+```
 python main.py
-
+```
 ### Step 3 (Dashboard)
+```
 streamlit run app.py
-
+```
 ## 📸 Screenshots
 (Add images here)
 
