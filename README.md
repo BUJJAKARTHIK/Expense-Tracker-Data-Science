@@ -49,7 +49,9 @@ python main.py
 streamlit run app.py
 ```
 ## 📸 Screenshots
-(Add images here)
+![Forecast](outputs/category_spending.png)
+![Forecast](outputs/monthly_trend.png)
+![Forecast](outputs/pie_chart.png) 
 
 ## 📈 Results
 - Identified highest spending category
